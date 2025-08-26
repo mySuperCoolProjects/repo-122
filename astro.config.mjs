@@ -7,13 +7,13 @@ export default defineConfig({
     assets: 'static'
   },
   //Deploy normal project
-  // base: '/repo-239/',
-  // site: 'https://mySuperCoolProjects.github.io/repo-239/'
+  base: '/repo-122/',
+  site: 'https://mySuperCoolProjects.github.io/repo-122/'
 
   //Deploy 20 Projects
   // base: '/20-projects-with-css/',
   // site: 'https://mySuperCoolProjects.github.io/20-projects-with-css/'
 
   //Localhost
-  site: 'http://localhost:4321/'
+  // site: 'http://localhost:4321/'
 });
